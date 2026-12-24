@@ -1,0 +1,2 @@
+{"incident": "Customers with exactly 20 orders see an empty third page. Page size is 10.",
+ "reference_fix": {"path": "pager.py", "old": "return total // size + 1", "new": "return (total + size - 1) // size"}}

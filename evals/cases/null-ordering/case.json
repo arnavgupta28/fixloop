@@ -1,0 +1,2 @@
+{"incident": "After the database migration, items with unknown stock no longer come first in the restock list.",
+ "reference_fix": {"path": "stock.py", "old": "row[\"quantity\"] or 0)", "new": "(row[\"quantity\"] is not None, row[\"quantity\"] or 0))"}}

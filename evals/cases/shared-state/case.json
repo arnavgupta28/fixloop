@@ -1,0 +1,2 @@
+{"incident": "New shoppers sometimes open the site and find another person's items already in their cart. Carts must never share a list with anything outside them.",
+ "reference_fix": {"path": "cart.py", "old": "items=[]):\n        self.items = items", "new": "items=()):\n        self.items = list(items)"}}
